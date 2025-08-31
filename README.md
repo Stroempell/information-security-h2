@@ -2,7 +2,7 @@
 ## Subtask x) - Intelligence-Driven Computer Network Defense
 
 ### Summary
-Organizations previously used processes to handle automated worms and viruses **after* the compromise. The same methods can't be used for Advanced Persistent Threats (APT). These threats use advanced tools, zero-days etc. over long periods.  
+Organizations previously used processes to handle automated worms and viruses **after** the compromise. The same methods can't be used for Advanced Persistent Threats (APT). These threats use advanced tools, zero-days etc. over long periods.  
 
 The cyber kill chain breaks down intrusions into phases: 
   - reconnaissance
